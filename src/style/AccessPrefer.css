@@ -1,0 +1,112 @@
+.settings-page 
+{
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px 16px;
+  text-align: left;
+  color: #17354d;
+}
+
+.settings-page h1 
+{
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+
+.settings-card 
+{
+  background-color: white;
+  border: 1px solid #aaaaaa;
+  border-radius: 5px;
+  padding: 8px 16px;
+  margin: 0 0 20px;
+}
+
+.settings-heading 
+{
+  font-size: 18px;
+  font-weight: 600;
+  color: #17354d;
+  margin: 20px 0 4px;
+}
+
+.settings-row 
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 58px;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.settings-toggle 
+{
+  appearance: none;
+  width: 46px;
+  height: 28px;
+  flex-shrink: 0;
+  background-color: #cccccc;
+  border-radius: 20px;
+  position: relative;
+  cursor: pointer;
+}
+
+.settings-toggle::before 
+{
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  top: 4px;
+  left: 4px;
+  background-color: white;
+  border-radius: 50%;
+}
+
+.settings-toggle:checked 
+{
+  background-color: #17354d;
+}
+
+.settings-toggle:checked::before 
+{
+  transform: translateX(18px);
+}
+
+.save-settings-button 
+{
+  width: 100%;
+  min-height: 48px;
+  background-color: #17354d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.reset-settings-button 
+{
+  display: block;
+  margin: 16px auto;
+  background: none;
+  border: none;
+  color: #17354d;
+  font-size: 16px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.settings-feedback 
+{
+  color: #237a57;
+  text-align: center;
+}
+
+.settings-page :focus-visible 
+{
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}

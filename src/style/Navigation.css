@@ -1,0 +1,56 @@
+/* Moved buttons here because navigation and buttons share too many things in common, also made the boxes appropriate sized.*/
+.navbar {
+  display: block;
+  width: 100%;
+  background-color: white;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+.navbar-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar li {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 56px;
+  padding: 4px;
+  box-sizing: border-box;
+
+  color: black;
+  background-color: white;
+  text-decoration: none;
+  text-align: center;
+
+  border: 1px solid black;
+  border-radius: 4px;
+
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background-color: #eeeeee;
+}
+
+.navbar a:focus-visible {
+  outline: 3px solid black;
+  outline-offset: 3px;
+}

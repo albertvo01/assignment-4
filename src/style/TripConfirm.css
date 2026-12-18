@@ -1,0 +1,110 @@
+.trip-confirm 
+{
+  max-width: 480px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px 16px;
+  text-align: left;
+}
+
+.trip-confirm h1 
+{
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+
+
+.confirm-card 
+{
+  background-color: white;
+  border: 1px solid #aaaaaa;
+  border-radius: 5px;
+  padding: 16px;
+}
+
+.confirm-card h2 
+{
+  font-size: 22px;
+  margin: 0 0 16px;
+}
+
+.confirm-card h3 
+{
+  font-size: 18px;
+  margin: 12px 0;
+}
+
+.confirm-card p 
+{
+  margin: 6px 0;
+}
+
+.confirm-row 
+{
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 12px 0;
+  font-size: 16px;
+}
+
+.confirm-card hr 
+{
+  border: none;
+  border-top: 1px solid #cccccc;
+  margin: 16px 0;
+}
+
+
+.confirm-features 
+{
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+
+.confirm-button 
+{
+  width: 100%;
+  min-height: 48px;
+  background-color: #17354d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+
+.return-button
+{
+  width: 100%;
+  min-height: 44px;
+  margin-top: 10px;
+  background-color: white;
+  color: #17354d;
+  border: 1px solid #17354d;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.trip-confirm button:focus-visible 
+{
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+
+.read-aloud-button 
+{
+  display: block;
+  margin: 10px auto;
+  background: none;
+  border: none;
+  color: #17354d;
+  font-size: 16px;
+  text-decoration: underline;
+  cursor: pointer;
+}

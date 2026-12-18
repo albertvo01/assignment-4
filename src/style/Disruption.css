@@ -1,0 +1,223 @@
+/* Shared by Disruption Alert, Recovery Options and Support Request. */
+.flow-page {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px 16px;
+  text-align: left;
+  color: #17354d;
+}
+
+.flow-page h1 {
+  font-size: 28px;
+  margin: 0 0 16px;
+}
+
+.flow-page p {
+  margin: 8px 0;
+}
+
+.flow-heading {
+  font-size: 18px;
+  margin: 20px 0 10px;
+}
+
+.flow-card {
+  background-color: white;
+  border: 1px solid #aaaaaa;
+  border-radius: 5px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.flow-card h2 {
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.flow-card h3 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+.flow-features {
+  font-size: 14px;
+  color: #3d4f5e;
+}
+
+.alert-banner {
+  background-color: #fff4db;
+  border: 2px solid #7a4b00;
+  border-radius: 5px;
+  color: #5c3800;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+
+.alert-banner p {
+  margin: 4px 0 0;
+}
+
+.alert-label {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.flow-primary,
+.flow-secondary,
+.flow-danger {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  border-radius: 4px;
+  font-size: 16px;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.flow-primary {
+  background-color: #17354d;
+  color: white;
+  border: 1px solid #17354d;
+}
+
+.flow-secondary {
+  background-color: white;
+  color: #17354d;
+  border: 1px solid #17354d;
+}
+
+.flow-danger {
+  background-color: #9b1c1c;
+  color: white;
+  border: 1px solid #9b1c1c;
+}
+
+.flow-link {
+  display: block;
+  margin: 10px auto;
+  background: none;
+  border: none;
+  color: #17354d;
+  font-size: 16px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.flow-page button:focus-visible,
+.flow-page input:focus-visible,
+.sim-panel summary:focus-visible,
+.sim-panel button:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+
+/* Support */
+.chat-log {
+  max-height: 220px;
+  overflow-y: auto;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  background-color: #f8fafc;
+}
+
+.chat-you {
+  text-align: right;
+}
+
+.chat-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px;
+  border: 1px solid #17354d;
+  border-radius: 4px;
+  font-size: 16px;
+  color: #17354d;
+  background-color: white;
+}
+
+.flow-page .trip-error {
+  color: #9b1c1c;
+  font-size: 14px;
+}
+
+.spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  margin-right: 8px;
+  vertical-align: middle;
+  border: 3px solid #cccccc;
+  border-top-color: #17354d;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+}
+
+/* Trip Status additions */
+.status-notice {
+  background-color: #e8f1f8;
+  border-left: 4px solid #17354d;
+  padding: 8px 12px;
+}
+
+.sim-panel {
+  margin: 20px 0 8px;
+  padding: 10px 12px;
+  border: 2px dashed #596b7a;
+  border-radius: 5px;
+  color: #17354d;
+  background-color: #f4f7fa;
+}
+
+.sim-panel summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.sim-panel p {
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.sim-panel button {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin: 8px 0;
+  background-color: white;
+  color: #17354d;
+  border: 1px solid #17354d;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Settings addition */
+.settings-note {
+  font-size: 14px;
+  color: #3d4f5e;
+  margin: 0 0 8px;
+}
+
+/* Focus lands on page headings after navigation */
+main h1:focus {
+  outline: none;
+}
+
+.flow-link:focus-visible,
+.read-aloud-button:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}

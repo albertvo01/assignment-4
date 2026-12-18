@@ -1,0 +1,148 @@
+.plan-trip {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px 16px;
+  box-sizing: border-box;
+  text-align: left;
+  color: #17354d;
+  color-scheme: light;
+}
+
+.plan-trip * {
+  box-sizing: border-box;
+}
+
+.plan-trip h1 {
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin: 0 0 24px;
+  line-height: 1.2;
+  color: #17354d;
+}
+
+/* Destination */
+
+.destination-section {
+  margin-bottom: 24px;
+}
+
+.destination-section label {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.destination-section select {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px;
+  border: 1px solid #9caab5;
+  border-radius: 10px;
+  background: white;
+  color: #17354d;
+  font-size: 16px;
+}
+
+/* Accessibility preferences */
+
+.preference-card {
+  min-width: 0;
+  margin: 0 0 24px;
+  padding: 8px 16px;
+  border: 1px solid #ccd6de;
+  border-radius: 12px;
+  background: white;
+}
+
+.preference-heading 
+{
+  font-size: 18px;
+  font-weight: 600;
+  color: #17354d;
+  margin: 12px 0 4px;
+}
+
+.preference-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 58px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.preference-row:not(:last-child) {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Toggle switches */
+
+.preference-toggle {
+  appearance: none;
+  width: 46px;
+  height: 28px;
+  flex-shrink: 0;
+  border: 1px solid #7c8794;
+  border-radius: 20px;
+  background: #9ca3af;
+  position: relative;
+  cursor: pointer;
+  margin: 0;
+}
+
+.preference-toggle::before {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  top: 3px;
+  left: 3px;
+  border-radius: 50%;
+  background: white;
+  transition: transform 0.15s ease;
+}
+
+.preference-toggle:checked {
+  background: #17354d;
+  border-color: #17354d;
+}
+
+.preference-toggle:checked::before {
+  transform: translateX(18px);
+}
+
+/* Primary button */
+
+.find-routes-button {
+  width: 100%;
+  min-height: 52px;
+  padding: 14px;
+  background: #17354d;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.find-routes-button:hover {
+  background: #244c69;
+}
+
+/* Accessibility and errors */
+
+.plan-trip :focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+
+.trip-error {
+  color: #b91c1c;
+  font-size: 14px;
+  margin-top: 8px;
+}

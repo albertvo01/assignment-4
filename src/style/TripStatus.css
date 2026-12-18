@@ -1,0 +1,157 @@
+.trip-status 
+{
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px 16px;
+  text-align: left;
+  color: #17354d;
+}
+
+.trip-status h1 
+{
+  font-size: 28px;
+  margin: 0 0 24px;
+}
+
+.trip-progress 
+{
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.progress-track 
+{
+  position: absolute;
+  top: 15px;
+  left: 12.5%;
+  right: 12.5%;
+  height: 4px;
+  background-color: #cccccc;
+}
+
+.progress-fill
+{
+  height: 100%;
+  background-color: #17354d;
+  transition: width 0.3s;
+}
+
+.progress-step 
+{
+  position: relative;
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.step-circle 
+{
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #cccccc;
+  color: #333333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-circle.active 
+{
+  background-color: #17354d;
+  color: white;
+}
+
+.status-card 
+{
+  background-color: white;
+  border: 1px solid #aaaaaa;
+  border-radius: 5px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.status-card h2 
+{
+  font-size: 22px;
+  margin: 0 0 8px;
+}
+
+.status-card h3 
+{
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.status-card p 
+{
+  margin: 8px 0;
+}
+
+.status-card hr 
+{
+  border: none;
+  border-top: 1px solid #cccccc;
+  margin: 16px 0;
+}
+
+.status-card .current-status 
+{
+  color: #237a57;
+}
+
+.status-card .countdown 
+{
+  font-size: 30px;
+  margin: 8px 0;
+}
+
+.status-button 
+{
+  width: 100%;
+  min-height: 48px;
+  background-color: #17354d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.assistance-button 
+{
+  width: 100%;
+  min-height: 44px;
+  background-color: white;
+  color: #17354d;
+  border: 1px solid #17354d;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.trip-status .read-aloud-button 
+{
+  display: block;
+  margin: 10px auto;
+  background: none;
+  border: none;
+  color: #17354d;
+  font-size: 16px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.trip-status button:focus-visible 
+{
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}

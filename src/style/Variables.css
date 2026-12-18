@@ -1,0 +1,21 @@
+:root {
+  --primary-color: #17324D;
+  --secondary-color: #2F6690;
+  --background-color: #F4F7FA;
+  --surface-color: #FFFFFF;
+  --text-color: #202B36;
+  --muted-color: #596B7A;
+  --success-color: #237A57;
+  --error-color: #B42318;
+  --border-color: #D5DEE7;
+
+  --main-font: Arial, sans-serif;
+
+  --spacing-small: 8px;
+  --spacing-medium: 16px;
+  --spacing-large: 24px;
+
+  --border-radius: 8px;
+}
+
+

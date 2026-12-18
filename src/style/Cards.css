@@ -1,0 +1,21 @@
+.route-card {
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: var(--spacing-large);
+  margin-bottom: var(--spacing-medium);
+}
+
+.route-card h2 {
+  color: var(--primary-color);
+}
+
+.status-success {
+  color: var(--success-color);
+  font-weight: bold;
+}
+
+.status-error {
+  color: var(--error-color);
+  font-weight: bold;
+}
